@@ -5,16 +5,45 @@ package-lock.json
 public
 public\favicon.svg
 public\icons.svg
-README.md
 src
 src\App.css
 src\App.tsx
 src\assets
-src\assets\hero.png
-src\assets\react.svg
-src\assets\vite.svg
+src\assets\images
+src\assets\images\th-1.jpg
+src\assets\images\th-2.jpg
+src\assets\images\th-3.jpg
+src\assets\images\th-4.png
+src\assets\images\th-5.jpg
+src\assets\images\th-6.jpg
+src\assets\images\vid th-1.jpg
+src\assets\images\vid th-2.jpg
+src\assets\images\vid th-3.jpg
+src\assets\videos
+src\assets\videos\vid 1.mp4
+src\assets\videos\vid 2.mp4
+src\assets\videos\vid 3.mp4
+src\components
+src\components\layout
+src\components\layout\Footer.tsx
+src\components\layout\Navbar.tsx
+src\components\sections
+src\components\sections\Contact.tsx
+src\components\sections\Hero.tsx
+src\components\sections\Pricing.tsx
+src\components\sections\Services.tsx
+src\components\sections\Work.tsx
+src\components\ui
+src\components\ui\ProjectCard.tsx
+src\components\ui\SectionHeading.tsx
+src\data
+src\data\projects.ts
+src\hooks
 src\index.css
 src\main.tsx
+src\types
+src\types\project.ts
+src\utils
 tsconfig.app.json
 tsconfig.json
 tsconfig.node.json

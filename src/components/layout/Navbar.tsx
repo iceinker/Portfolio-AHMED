@@ -7,7 +7,7 @@ import type { ReactElement } from 'react'
 
 const navigationLinks = [
   { label: 'Work', href: '#work' },
-  { label: 'About', href: '#about' },
+  { label: 'Pricing', href: '#pricing' },
   { label: 'Services', href: '#services' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -30,15 +30,15 @@ function Navbar(): ReactElement {
           href="#home"
           onClick={closeMenu}
           className="group flex items-center gap-3"
-          aria-label="Ahmed - Home"
+          aria-label="FFTSPUAMA - Home"
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#B7FF35] text-sm font-black text-black transition-transform duration-300 group-hover:rotate-12">
-            A.
+            F.
           </span>
 
           <span className="flex flex-col leading-none">
             <span className="text-sm font-bold tracking-[0.16em] text-white">
-              AHMED
+              FFTSPUAMA
             </span>
             <span className="mt-1 text-[9px] tracking-[0.24em] text-white/40">
               VIDEO EDITOR
@@ -48,7 +48,7 @@ function Navbar(): ReactElement {
 
         {/* Desktop Navigation */}
         <div className="hidden items-center gap-9 md:flex">
-          {navigationLinks.map((link, index) => (
+          {navigationLinks.map((link) => (
             <a
               key={link.label}
               href={link.href}
@@ -56,9 +56,7 @@ function Navbar(): ReactElement {
             >
               {link.label}
 
-              <span
-                className={`absolute -bottom-0.5 left-0 h-px w-0 bg-[#B7FF35] transition-all duration-300 group-hover:w-full ${index === 0 ? '' : ''}`}
-              />
+              <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-[#B7FF35] transition-all duration-300 group-hover:w-full" />
             </a>
           ))}
         </div>
@@ -77,7 +75,9 @@ function Navbar(): ReactElement {
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
           className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-[#B7FF35] hover:text-[#B7FF35] md:hidden"
-          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-label={
+            menuOpen ? 'Close navigation menu' : 'Open navigation menu'
+          }
           aria-expanded={menuOpen}
         >
           {menuOpen ? <X size={20} /> : <Menu size={20} />}
