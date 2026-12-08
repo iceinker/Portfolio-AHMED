@@ -4,7 +4,6 @@ export interface Project {
   title: string
   category: string
   year: string
-  description: string
   accent: string
   thumbnail: string
   videoUrl?: string

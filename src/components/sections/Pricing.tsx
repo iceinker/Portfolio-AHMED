@@ -103,102 +103,141 @@ function Pricing(): ReactElement {
 
         {/* Pricing Cards */}
         <div className="mt-12 grid grid-cols-1 gap-5 lg:grid-cols-3">
-          {plans.map((plan, index) => (
-            <motion.article
-              key={plan.name}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.1 }}
-              transition={{
-                duration: 0.7,
-                delay: index * 0.12,
-                ease: [0.22, 1, 0.36, 1],
-              }}
-              className={`relative flex flex-col border p-6 sm:p-8 ${
-                plan.featured
-                  ? 'border-[#B7FF35]/60 bg-[#B7FF35]/[0.04]'
-                  : 'border-white/10 bg-white/[0.02]'
-              }`}
-            >
-              {plan.featured && (
-                <div className="absolute -top-px right-7 bg-[#B7FF35] px-4 py-2 text-[9px] font-bold uppercase tracking-[0.2em] text-[#080808]">
-                  Recommended
-                </div>
-              )}
+          {plans.map((plan, index) => {
+            const isPremium = plan.name === 'Premium'
+            const isHighlighted = plan.featured || isPremium
 
-              {/* Plan Icon */}
-              <div
-                className={`mb-6 flex h-11 w-11 items-center justify-center border ${
-                  plan.featured
-                    ? 'border-[#B7FF35]/40 text-[#B7FF35]'
-                    : 'border-white/10 text-white/60'
+            return (
+              <motion.article
+                key={plan.name}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.1 }}
+                animate={
+                  isPremium
+                    ? {
+                        y: [0, -10, 0],
+                        borderColor: [
+                          'rgba(183,255,53,0.45)',
+                          'rgba(183,255,53,1)',
+                          'rgba(183,255,53,0.45)',
+                        ],
+                        boxShadow: [
+                          '0 0 0 rgba(183,255,53,0)',
+                          '0 12px 32px rgba(183,255,53,0.13)',
+                          '0 0 0 rgba(183,255,53,0)',
+                        ],
+                      }
+                    : undefined
+                }
+                transition={{
+                  duration: 0.7,
+                  delay: index * 0.12,
+                  ease: [0.22, 1, 0.36, 1],
+                  ...(isPremium && {
+                    y: {
+                      duration: 4,
+                      repeat: Infinity,
+                      ease: 'easeInOut',
+                    },
+                    borderColor: {
+                      duration: 4,
+                      repeat: Infinity,
+                      ease: 'easeInOut',
+                    },
+                    boxShadow: {
+                      duration: 4,
+                      repeat: Infinity,
+                      ease: 'easeInOut',
+                    },
+                  }),
+                }}
+                className={`relative flex flex-col border p-6 sm:p-8 ${
+                  isHighlighted
+                    ? 'border-[#B7FF35]/60 bg-[#B7FF35]/[0.04]'
+                    : 'border-white/10 bg-white/[0.02]'
                 }`}
               >
-                {plan.icon}
-              </div>
+                {plan.featured && (
+                  <div className="absolute -top-px right-7 bg-[#B7FF35] px-4 py-2 text-[9px] font-bold uppercase tracking-[0.2em] text-[#080808]">
+                    Recommended
+                  </div>
+                )}
 
-              {/* Plan Name */}
-              <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/40">
-                {plan.subtitle}
-              </p>
+                {/* Plan Icon */}
+                <div
+                  className={`mb-6 flex h-11 w-11 items-center justify-center border ${
+                    isHighlighted
+                      ? 'border-[#B7FF35]/40 text-[#B7FF35]'
+                      : 'border-white/10 text-white/60'
+                  }`}
+                >
+                  {plan.icon}
+                </div>
 
-              <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
-                {plan.name}
-              </h3>
-
-              {/* Price */}
-              <div className="mt-6 flex items-baseline gap-2 border-b border-white/10 pb-6">
-                <span className="text-5xl font-bold tracking-[-0.06em] text-white">
-                  {plan.price}
-                </span>
-                <span className="text-xs text-white/35">
-                  {plan.period}
-                </span>
-              </div>
-
-              {/* Features */}
-              <div className="flex-1 py-7">
-                <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/35">
-                  Included
+                {/* Plan Name */}
+                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/40">
+                  {plan.subtitle}
                 </p>
 
-                <ul className="space-y-4">
-                  {plan.features.map((feature) => (
-                    <li
-                      key={feature}
-                      className="flex items-start gap-3 text-sm leading-relaxed text-white/65"
-                    >
-                      <Check
-                        size={16}
-                        className={`mt-0.5 shrink-0 ${
-                          plan.featured
-                            ? 'text-[#B7FF35]'
-                            : 'text-white/40'
-                        }`}
-                      />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+                <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
+                  {plan.name}
+                </h3>
 
-              {/* CTA */}
-              <a
-                href="#contact"
-                className={`group flex w-full items-center justify-between border px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] transition-all duration-300 ${
-                  plan.featured
-                    ? 'border-[#B7FF35] bg-[#B7FF35] text-[#080808] hover:bg-transparent hover:text-[#B7FF35]'
-                    : 'border-white/15 text-white hover:border-[#B7FF35] hover:text-[#B7FF35]'
-                }`}
-              >
-                Choose {plan.name}
-                <ArrowUpRight
-                  size={17}
-                  className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-                />
-              </a>
-            </motion.article>
-          ))}
+                {/* Price */}
+                <div className="mt-6 flex items-baseline gap-2 border-b border-white/10 pb-6">
+                  <span className="text-5xl font-bold tracking-[-0.06em] text-white">
+                    {plan.price}
+                  </span>
+                  <span className="text-xs text-white/35">
+                    {plan.period}
+                  </span>
+                </div>
+
+                {/* Features */}
+                <div className="flex-1 py-7">
+                  <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/35">
+                    Included
+                  </p>
+
+                  <ul className="space-y-4">
+                    {plan.features.map((feature) => (
+                      <li
+                        key={feature}
+                        className="flex items-start gap-3 text-sm leading-relaxed text-white/65"
+                      >
+                        <Check
+                          size={16}
+                          className={`mt-0.5 shrink-0 ${
+                            isHighlighted
+                              ? 'text-[#B7FF35]'
+                              : 'text-white/40'
+                          }`}
+                        />
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* CTA */}
+                <a
+                  href="#contact"
+                  className={`group flex w-full items-center justify-between border px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] transition-all duration-300 ${
+                    isHighlighted
+                      ? 'border-[#B7FF35] bg-[#B7FF35] text-[#080808] hover:bg-transparent hover:text-[#B7FF35]'
+                      : 'border-white/15 text-white hover:border-[#B7FF35] hover:text-[#B7FF35]'
+                  }`}
+                >
+                  Choose {plan.name}
+                  <ArrowUpRight
+                    size={17}
+                    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                  />
+                </a>
+              </motion.article>
+            )
+          })}
         </div>
       </div>
     </section>

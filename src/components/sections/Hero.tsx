@@ -20,7 +20,7 @@ function Hero(): ReactElement {
 
     const interval = window.setInterval(() => {
       setActiveSlide((current) => (current + 1) % heroSlides.length)
-    }, 4500)
+    }, 2500)
 
     return () => window.clearInterval(interval)
   }, [])
@@ -183,7 +183,7 @@ function Hero(): ReactElement {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.98 }}
                   transition={{
-                    duration: 0.8,
+                    duration: 0.45,
                     ease: [0.22, 1, 0.36, 1],
                   }}
                   className="absolute inset-0 h-full w-full object-contain p-3 transition-transform duration-700 group-hover:scale-[1.025] sm:p-5"

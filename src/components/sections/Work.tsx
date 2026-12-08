@@ -206,7 +206,7 @@ function Work(): ReactElement {
             />
 
             <ProjectGallery
-              title="Video Projects"
+              title="Recent Work"
               projects={videoProjects}
               type="video"
             />

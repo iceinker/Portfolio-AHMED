@@ -62,10 +62,6 @@ function ProjectCard({ project, index }: ProjectCardProps): ReactElement {
           <h3 className="text-xl font-bold tracking-tight text-white transition-colors duration-300 group-hover:text-[#B7FF35] sm:text-2xl">
             {project.title}
           </h3>
-
-          <p className="mt-3 max-w-md text-sm leading-relaxed text-white/40">
-            {project.description}
-          </p>
         </div>
 
         <span className="shrink-0 pt-1 text-xs tabular-nums text-white/30">
