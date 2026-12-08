@@ -12,9 +12,10 @@ import videoThumbnail1 from '../assets/images/vid th-1.jpg'
 import videoThumbnail2 from '../assets/images/vid th-2.jpg'
 import videoThumbnail3 from '../assets/images/vid th-3.jpg'
 
-import video1 from '../assets/videos/vid 1.mp4'
-import video2 from '../assets/videos/vid 2.mp4'
-import video3 from '../assets/videos/vid 3.mp4'
+// Temporarily disabled until video files are available
+// import video1 from '../assets/videos/vid 1.mp4'
+// import video2 from '../assets/videos/vid 2.mp4'
+// import video3 from '../assets/videos/vid 3.mp4'
 
 export const projects: Project[] = [
   {
@@ -70,8 +71,8 @@ export const projects: Project[] = [
       'A creative project combining striking imagery, dynamic pacing, and a cohesive visual identity.',
     accent: '#F472B6',
     thumbnail: videoThumbnail1,
-    videoUrl: video1,
     featured: true,
+    // videoUrl: video1,
   },
   {
     id: 'after-the-cut',
@@ -82,8 +83,8 @@ export const projects: Project[] = [
       'A short-form editing concept built around engaging sequences and strong visual impact.',
     accent: '#FB923C',
     thumbnail: videoThumbnail2,
-    videoUrl: video2,
     featured: true,
+    // videoUrl: video2,
   },
   {
     id: 'visual-frequency',
@@ -94,8 +95,8 @@ export const projects: Project[] = [
       'An energetic editing concept connecting music, movement, and visuals into one experience.',
     accent: '#2DD4BF',
     thumbnail: videoThumbnail3,
-    videoUrl: video3,
     featured: true,
+    // videoUrl: video3,
   },
 ]
 
