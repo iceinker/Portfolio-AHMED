@@ -13,9 +13,9 @@ import videoThumbnail2 from '../assets/images/vid th-2.jpg'
 import videoThumbnail3 from '../assets/images/vid th-3.jpg'
 
 // Temporarily disabled until video files are available
-// import video1 from '../assets/videos/vid 1.mp4'
+import video1 from '../assets/videos/vid 1.mp4'
 // import video2 from '../assets/videos/vid 2.mp4'
-// import video3 from '../assets/videos/vid 3.mp4'
+import video3 from '../assets/videos/vid 3.mp4'
 
 export const projects: Project[] = [
   {
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     accent: '#F472B6',
     thumbnail: videoThumbnail1,
     featured: true,
-    // videoUrl: video1,
+    videoUrl: video1,
   },
   {
     id: 'after-the-cut',
@@ -96,7 +96,7 @@ export const projects: Project[] = [
     accent: '#2DD4BF',
     thumbnail: videoThumbnail3,
     featured: true,
-    // videoUrl: video3,
+    videoUrl: video3,
   },
 ]
 
