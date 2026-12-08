@@ -23,4 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-/src/assets/videos/
+# Large video files
+*.mp4
+*.webm
+*.mov
