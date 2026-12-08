@@ -16,13 +16,13 @@ src\assets\images\th-3.jpg
 src\assets\images\th-4.png
 src\assets\images\th-5.jpg
 src\assets\images\th-6.jpg
-src\assets\images\vid th-1.jpg
-src\assets\images\vid th-2.jpg
-src\assets\images\vid th-3.jpg
+src\assets\images\vid-th-1.jpg
+src\assets\images\vid-th-2.jpg
+src\assets\images\vid-th-3.jpg
 src\assets\videos
-src\assets\videos\vid 1.mp4
-src\assets\videos\vid 2.mp4
-src\assets\videos\vid 3.mp4
+src\assets\videos\vid-1.mp4
+src\assets\videos\vid-2.mp4
+src\assets\videos\vid-3.mp4
 src\components
 src\components\layout
 src\components\layout\Footer.tsx

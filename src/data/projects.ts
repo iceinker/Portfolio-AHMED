@@ -8,14 +8,14 @@ import thumbnail4 from '../assets/images/th-4.png'
 import thumbnail5 from '../assets/images/th-5.jpg'
 import thumbnail6 from '../assets/images/th-6.jpg'
 
-import videoThumbnail1 from '../assets/images/vid th-1.jpg'
-import videoThumbnail2 from '../assets/images/vid th-2.jpg'
-import videoThumbnail3 from '../assets/images/vid th-3.jpg'
+import videoThumbnail1 from '../assets/images/vid-th-1.jpg'
+import videoThumbnail2 from '../assets/images/vid-th-2.jpg'
+import videoThumbnail3 from '../assets/images/vid-th-3.jpg'
 
 // Temporarily disabled until video files are available
-import video1 from '../assets/videos/vid 1.mp4'
-// import video2 from '../assets/videos/vid 2.mp4'
-import video3 from '../assets/videos/vid 3.mp4'
+import video1 from '../assets/videos/vid-1.mp4'
+// import video2 from '../assets/videos/vid-2.mp4'
+import video3 from '../assets/videos/vid-3.mp4'
 
 export const projects: Project[] = [
   {
