@@ -1,6 +1,13 @@
+
 import type { ReactElement } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Mail, Send } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  Mail,
+  Send,
+  MessageCircle,
+} from "lucide-react";
 
 import SectionHeading from "../ui/SectionHeading";
 
@@ -14,6 +21,8 @@ const socialLinks = [
 
 function Contact(): ReactElement {
   const email = "fftspuamabsns@gmail.com";
+  const phone = "201108058287";
+  const whatsappUrl = `https://wa.me/${phone}`;
 
   return (
     <section
@@ -51,17 +60,33 @@ function Contact(): ReactElement {
               </h3>
             </div>
 
-            <a
-              href={`mailto:${email}?subject=${encodeURIComponent("Video Editing Project Inquiry")}`}
-              className="group mt-12 flex w-fit items-center gap-5 border-b border-[#B7FF35] pb-4 text-sm font-semibold text-white transition-colors hover:text-[#B7FF35] sm:text-base"
-            >
-              <Mail size={19} className="text-[#B7FF35]" />
-              {email}
-              <ArrowUpRight
-                size={19}
-                className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-              />
-            </a>
+            <div className="mt-12 flex flex-col items-start gap-6">
+              <a
+                href={`mailto:${email}?subject=${encodeURIComponent("Video Editing Project Inquiry")}`}
+                className="group flex w-fit items-center gap-5 border-b border-[#B7FF35] pb-4 text-sm font-semibold text-white transition-colors hover:text-[#B7FF35] sm:text-base"
+              >
+                <Mail size={19} className="text-[#B7FF35]" />
+                {email}
+                <ArrowUpRight
+                  size={19}
+                  className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
+              </a>
+
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="group flex w-fit items-center gap-5 border-b border-[#B7FF35] pb-4 text-sm font-semibold text-white transition-colors hover:text-[#B7FF35] sm:text-base"
+              >
+                <MessageCircle size={19} className="text-[#B7FF35]" />
+                WhatsApp
+                <ArrowUpRight
+                  size={19}
+                  className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
+              </a>
+            </div>
           </motion.div>
 
           {/* Contact Details */}
@@ -87,6 +112,21 @@ function Contact(): ReactElement {
                     className="mt-3 inline-block text-sm font-medium text-white transition-colors hover:text-[#B7FF35]"
                   >
                     {email}
+                  </a>
+                </div>
+
+                <div>
+                  <p className="text-[10px] uppercase tracking-[0.2em] text-white/30">
+                    WhatsApp
+                  </p>
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-white transition-colors hover:text-[#B7FF35]"
+                  >
+                    +20 110 805 8287
+                    <ArrowUpRight size={14} />
                   </a>
                 </div>
 
