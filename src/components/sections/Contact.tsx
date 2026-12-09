@@ -5,19 +5,10 @@ import {
   ArrowDown,
   ArrowUpRight,
   Mail,
-  Send,
   MessageCircle,
 } from "lucide-react";
 
 import SectionHeading from "../ui/SectionHeading";
-
-const socialLinks = [
-  {
-    label: "YouTube",
-    href: "https://www.youtube.com/",
-    icon: Send,
-  },
-];
 
 function Contact(): ReactElement {
   const email = "fftspuamabsns@gmail.com";
@@ -141,33 +132,6 @@ function Contact(): ReactElement {
                     </span>
                   </div>
                 </div>
-              </div>
-            </div>
-
-            <div className="mt-12 border-t border-white/10 pt-7">
-              <p className="text-[10px] uppercase tracking-[0.2em] text-white/30">
-                Find me online
-              </p>
-
-              <div className="mt-5 flex flex-wrap gap-3">
-                {socialLinks.map((social) => {
-                  const Icon = social.icon;
-
-                  return (
-                    <a
-                      key={social.label}
-                      href={social.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={social.label}
-                      className="flex items-center gap-2 border border-white/10 px-4 py-3 text-xs font-medium text-white/60 transition-all duration-300 hover:border-[#B7FF35]/40 hover:text-[#B7FF35]"
-                    >
-                      <Icon size={15} />
-                      {social.label}
-                      <ArrowUpRight size={13} />
-                    </a>
-                  );
-                })}
               </div>
             </div>
           </motion.div>
