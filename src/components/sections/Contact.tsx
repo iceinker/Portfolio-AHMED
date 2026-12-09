@@ -13,7 +13,7 @@ const socialLinks = [
 ];
 
 function Contact(): ReactElement {
-  const email = "16428f@gmail.com";
+  const email = "fftspuamabsns@gmail.com";
 
   return (
     <section
