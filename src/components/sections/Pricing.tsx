@@ -25,7 +25,7 @@ const plans: PricingPlan[] = [
   {
     name: 'Starter',
     subtitle: 'Clean and simple editing',
-    price: '$1 per minute',
+    price: '$10 per minute',
     period: '/ project',
     features: [
       'Simple transitions',
@@ -38,7 +38,7 @@ const plans: PricingPlan[] = [
   {
     name: 'Pro',
     subtitle: 'More creative detail',
-    price: '$3 per minute',
+    price: '$20 per minute',
     period: '/ project',
     features: [
       'Everything in Starter',
@@ -54,7 +54,7 @@ const plans: PricingPlan[] = [
   {
     name: 'Premium',
     subtitle: 'Full creative treatment',
-    price: '$5 per minute',
+    price: '$40 per minute',
     period: '/ project',
     features: [
       'Everything in Pro',
